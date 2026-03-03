@@ -1,0 +1,17 @@
+{
+  "name": "maya-recreation-club",
+  "version": "1.0.0",
+  "description": "Maya Recreation Club Hansi - Premium Recreation Club Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "author": "Maya Recreation Club",
+  "license": "ISC"
+}
